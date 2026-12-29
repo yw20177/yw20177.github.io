@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<section class="intro">
+  <p class="intro__lead">{{ site.tagline }}</p>
+</section>
+
+<section aria-labelledby="projects-heading">
+  <h1 class="section-label" id="projects-heading">Projects</h1>
+  <div class="card-grid">
+    {%- assign projects = site.projects | sort: "order" -%}
+    {%- for project in projects %}
+    <a class="card" href="{{ project.url | relative_url }}">
+      {%- if project.image %}
+      <img class="card__image" src="{{ project.image | relative_url }}" alt="" loading="lazy">
+      {%- endif %}
+      <div class="card__body">
+        <h2 class="card__title">{{ project.title | escape }}</h2>
+        {%- if project.summary %}
+        <p class="card__summary">{{ project.summary }}</p>
+        {%- endif %}
+      </div>
+    </a>
+    {%- endfor %}
+  </div>
+</section>

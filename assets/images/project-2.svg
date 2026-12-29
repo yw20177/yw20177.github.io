@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Placeholder image">
+  <rect width="800" height="600" fill="#ece3d3"/>
+  <rect x="110" y="120" width="260" height="260" fill="#a4622a" opacity=".22"/>
+  <rect x="300" y="230" width="340" height="250" fill="#a4622a" opacity=".18"/>
+  <path d="M0 500 L260 400 L470 470 L800 360 V600 H0Z" fill="#a4622a" opacity=".3"/>
+</svg>

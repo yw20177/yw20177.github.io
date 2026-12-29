@@ -1,0 +1,12 @@
+# Profile links shown on the About page and in the footer.
+# Paste your profile address into `url`. Entries with an empty url are hidden.
+- name: Google Scholar
+  url: ""
+- name: ORCID
+  url: ""
+- name: GitHub
+  url: ""
+- name: LinkedIn
+  url: ""
+- name: ResearchGate
+  url: ""

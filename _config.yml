@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------
+# Site settings. Edit the values below, then rebuild the site.
+# (Changes to this file need a restart of `jekyll serve`.)
+# ---------------------------------------------------------------
+
+title: "Yao Wang"                       # shown in the top-left corner and browser tab
+tagline: "I work with coastal communities, scientists and designers to plan for climate change together, a process known as co-production."
+description: "Yao Wang is an Assistant Professor in the Robert Reich School of Landscape Architecture at Louisiana State University, working on co-production and coastal climate resilience."
+
+url: "https://yw20177.github.io"
+baseurl: ""
+
+author:
+  name: "Yao Wang"
+  credentials: "Ph.D."                  # shown after the name on the About page
+  role: "Assistant Professor"
+  affiliation: "Robert Reich School of Landscape Architecture, Louisiana State University"
+  affiliation_url: "https://design.lsu.edu/"
+  email: "yaowang@lsu.edu"              # leave empty to hide
+  photo: "/assets/images/photo-placeholder.svg"
+  cv: ""                                # e.g. /assets/files/cv.pdf (leave empty to hide)
+
+# ---------------------------------------------------------------
+# Build settings. You normally do not need to change these.
+# ---------------------------------------------------------------
+
+markdown: kramdown
+
+collections:
+  projects:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

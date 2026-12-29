@@ -1,0 +1,10 @@
+<ul class="link-list">
+  {%- if site.author.email and site.author.email != "" %}
+  <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+  {%- endif -%}
+  {%- for link in site.data.social -%}
+    {%- if link.url and link.url != "" %}
+  <li><a href="{{ link.url }}" rel="me">{{ link.name | escape }}</a></li>
+    {%- endif -%}
+  {%- endfor %}
+</ul>

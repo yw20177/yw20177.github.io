@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<article class="about">
+  <aside class="about__side">
+    {%- if site.author.photo and site.author.photo != "" %}
+    <img class="about__photo" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name | escape }}">
+    {%- endif %}
+    {% include social-links.html %}
+  </aside>
+  <div class="about__main prose">
+    <h1>{{ site.author.name | escape }}{% if site.author.credentials and site.author.credentials != "" %}, {{ site.author.credentials | escape }}{% endif %}</h1>
+    <p class="role">
+      {{ site.author.role | escape }}<br>
+      {%- if site.author.affiliation_url and site.author.affiliation_url != "" %}
+      <a href="{{ site.author.affiliation_url }}">{{ site.author.affiliation | escape }}</a>
+      {%- else %}
+      {{ site.author.affiliation | escape }}
+      {%- endif %}
+    </p>
+    {{ content }}
+    {%- if site.author.cv and site.author.cv != "" %}
+    <p><a class="button" href="{{ site.author.cv | relative_url }}">Curriculum Vitae (PDF)</a></p>
+    {%- endif %}
+  </div>
+</article>

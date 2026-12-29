@@ -1,0 +1,82 @@
+# Publications, grouped by category. Categories appear in the order listed here.
+# Each item needs `text` (the full citation; *asterisks* make italics,
+# **double asterisks** make bold). `doi` and `url` are optional.
+# Write a vertical bar as &#124; so it is not mistaken for a table.
+
+- category: Journal Articles
+  items:
+    - text: "Islam, M. M., **Wang, Y.**, Jahan, I., Sahoo, B., Jamal, A., Summerlin, S., Lehmann, B., & Birch, T. (2026). Nature-Inspired Hexagonal Terraces for Coastal Wetland Restoration: A Numerical Assessment of Sediment Retention and Hydrodynamic Performance in Coastal Louisiana. *Estuarine, Coastal and Shelf Science*."
+    - text: "**Wang, Y.**, & Wang, Q. (2026). Designing with Communities: Co-Production as a Pedagogical Framework for Climate-Responsive Design Studios in Louisiana. *Landscape Research Record*."
+    - text: "Wang, Q., & **Wang, Y.** (2026). Designing for Boundary Crossing: Pedagogical Conditions in a Cross-Institutional Interdisciplinary Studio for Climate Resilience. *Landscape Research Record*."
+    - text: "Brooks, J., & **Wang, Y.** (2026). Flood Sandbox: Participatory Planning Through Digital Gamification. *Journal of Digital Landscape Architecture*."
+    - text: "Wang, Q., & **Wang, Y.** (2026). Artificial Intelligence-Assisted Ideation and Digital Fabrication for Adaptive Living Shoreline Infrastructure. *Journal of Digital Landscape Architecture*."
+    - text: "Ackerman, A., **Wang, Y.**, & Bryant, M. (2020). Animation of High Wind-Speed Coastal Storm Events with Computational Fluid Dynamics: Digital Simulation of Protective Barrier Dunes. *Journal of Digital Landscape Architecture*, 5-2020, 498–509."
+      doi: "10.14627/537690051"
+    - text: "Ramyar, R., Bryant, M., & **Wang, Y.** (2020). Windcatcher: A Passive Adaptive System for the New Climate. *Prometheus*, 4, 110–113."
+    - text: "Wang, Q., Han, X. L., & **Wang, Y.** (2014). Characteristics of Children's Outdoor Physical Activity in Mixed Land Use Neighborhood: Case Study of the Neighborhood of Huaqing Jiayuan in Beijing. *Human Geography*, 29(2), 35–40."
+      doi: "10.13959/j.issn.1003-2398.2014.02.004"
+    - text: "**Wang, Y.**, Liu, X. L., & Wang, Q. (2011). Restoration and Protection of Traditional Worship Spaces: A Case Study of the Temple of Heaven, the Altar to Earth, the Altar of Sun, and the Altar of Moon. *Journal of Architecture, Shandong University*, 26(5), 481–485."
+      doi: "10.3969/j.issn.1673-7644.2011.05.016"
+
+- category: Reports and Online Articles
+  items:
+    - text: "**Wang, Y.**, & Bryant, M. (2023). Case Study Report: Louisiana's Strategic Adaptations for Future Environments (LA SAFE). Association of Collegiate Schools of Planning and Lincoln Institute of Land Policy."
+    - text: "**Wang, Y.**, & Wang, Q. (2023). *How Can Communities Be Engaged in Climate Change?* Virginia Scientists & Educators Alliance (VA SEA) 2023 Lesson Plans. VIMS, William & Mary."
+      url: "https://scholarworks.wm.edu/vasea_lessonplans/3"
+    - text: "Wang, Q., & **Wang, Y.** (2022). *How Resilient Is It? The Resilience Quotient Zoning Ordinance*. Virginia Scientists & Educators Alliance (VA SEA) 2022 Lesson Plans. VIMS, William & Mary."
+      doi: "10.25773/cjn4-jb26"
+    - text: "Wang, Q., & **Wang, Y.** (2022, May 12). Bring Scientific Research into K-12 Classrooms. *Virginia Sea Grant*."
+      url: "https://vaseagrant.org/bringing-scientific-research-to-classrooms/"
+
+- category: Dissertation and Thesis
+  items:
+    - text: "**Wang, Y.** (2023). *Building Planning Capacity for Coastal Adaptation: Co-Production of Knowledge and Policy in U.S. Communities* (doctoral dissertation). SUNY-ESF, Syracuse, New York."
+    - text: "**Wang, Y.** (2012). *A Study on the Landscape Heritage of Peking University Campus* (master's thesis). Beijing Forestry University, Beijing."
+
+- category: Invited Talks
+  items:
+    - text: "**Wang, Y.** (2025, November). National Urban Research & Extension Center, Built Environment Rx: Healing Urban Systems through Design, Policy, and Practice. Washington State University, online."
+
+- category: Conference Presentations
+  items:
+    - text: "Wang, Q., & **Wang, Y.** (2026, October). *Designing Flood-Resilient Housing on Reclaimed Land*. 2026 Intersections Research Conference: Urban Design Matters, New York, New York."
+    - text: "**Wang, Y.**, & Wang, Q. (2026, October). *Community-Driven Coastal Resilience: Interdisciplinary Urban and Landscape Design Studios in Louisiana*. Association of Collegiate Schools of Planning (ACSP) Annual Conference."
+    - text: "**Wang, Y.**, Wang, Q., Hebert, E., & Ramirez, L. (2026, March). *Community-Driven Living Shorelines: An Interdisciplinary Studio in Algiers and Brechtel Park, New Orleans*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
+    - text: "Wang, Q., **Wang, Y.**, Waliuba, J., & Aliyeva, N. (2026, March). *Interdisciplinary Service-Learning in Design Education: Bridging Urban and Landscape Design for Community Resilience in Savannah, Georgia*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
+    - text: "Jahan, I., Jamal, A., & **Wang, Y.** (2026, March). *Integrating Nature-Based Design and Cultural Heritage for Climate-Resilient Futures: A Case Study of Port Fourchon, Louisiana*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
+    - text: "Islam, M., & **Wang, Y.** (2026, March). *Integrating Nature-Based Design and Cultural Heritage for Climate-Resilient Futures: A Case Study of Port Fourchon, Louisiana*. Annual Meeting of the American Association of Geographers (AAG), San Francisco, California."
+    - text: "**Wang, Y.**, Wang, Q., Frampton, C., & Ramirez, L. (2025, December). *Co-Producing Climate Services Through Community-Led Planning Strategies in Coastal Louisiana*. American Geophysical Union (AGU) Annual Meeting, New Orleans, Louisiana."
+    - text: "Sahoo, B., & **Wang, Y.** (2025, November). *Integrating Nature-Based Design and Cultural Heritage for Climate-Resilient Futures: A Case Study of Port Fourchon, Louisiana*. Coastal and Estuarine Research Federation (CERF) Conference, Richmond, Virginia."
+    - text: "**Wang, Y.**, & Wang, Q. (2025, October). *Building Rural Resilience: A Comparative Spatial Analysis of Nature-Based Solutions in Louisiana*. Association of Collegiate Schools of Planning (ACSP) Annual Conference, Minneapolis, Minnesota."
+    - text: "Wang, Q., & **Wang, Y.** (2025, October). *Interdisciplinary Service-Learning: Urban & Landscape Design for Climate Adaptation*. Association of Collegiate Schools of Planning (ACSP) Annual Conference, Minneapolis, Minnesota."
+    - text: "Aliyeva, N., Waliuba, J., Crawford, G., Roche, J., Fanning, W., **Wang, Y.**, & Wang, Q. (2025, October). *Eco Collective &#124; Designing Inclusive Futures for Savannah Georgia*. Georgia Planning Association Fall Conference, Athens, Georgia."
+    - text: "Islam, M., & **Wang, Y.** (2025, August). *Integrating Nature-Based Design and Cultural Heritage for Climate-Resilient Futures: A Case Study of Port Fourchon, Louisiana*. LSU 20 Years after Hurricane Katrina Symposium, Baton Rouge, Louisiana."
+    - text: "**Wang, Y.** (2025, May). *Developing Integrated Engineering and Design Solutions (DEEDS) for Coastal Louisiana Summer Program*. State of the Coast Conference, New Orleans, Louisiana."
+    - text: "Wang, Q., & **Wang, Y.** (2025, March). *Resilience-Based Adaptation in Rural Georgia: A Comparative Analysis of Nature-Based Solutions for Flood Risk Management in Coastal and Inland Counties*. Council of Educators in Landscape Architecture (CELA), Portland, Oregon."
+    - text: "**Wang, Y.** (2024, November). *Evaluating the Integration of Nature-Based Solutions in Louisiana Parishes*. Association of Collegiate Schools of Planning (ACSP) Annual Conference, Seattle, Washington."
+    - text: "**Wang, Y.** (2024, March). *Building Community Resilience: A Sustainable Landscape Blueprint for Baton Rouge*. Council of Educators in Landscape Architecture (CELA), St. Louis, Missouri."
+    - text: "**Wang, Y.**, & Bryant, M. (2023, March). *Enhancing the Science-Practice Interface: Co-Production of Knowledge for Community-Based Climate Adaptation Planning*. Council of Educators in Landscape Architecture (CELA), San Antonio, Texas."
+    - text: "**Wang, Y.**, & Bryant, M. (2022, July). *Advance Coastal Adaptation Planning: Analysis of Louisiana's Strategic Adaptations for Future Environments*. 47th Annual Natural Hazards Research and Applications Workshop & Researchers Meeting, Broomfield, Colorado."
+    - text: "**Wang, Y.** (2022, April). *How Can Communities Be Engaged in Climate Change?* Virginia Scientists & Educators Alliance (VA SEA) 2022 Lesson Plan Expo, online."
+    - text: "**Wang, Y.** (2019, November). *Windcatcher: A Passive Adaptive System for the New Climate*. 4th International Symposium of the PhD Program, IIT, Chicago."
+    - text: "**Wang, Y.**, & Bryant, M. (2019, March). *Public Engagement in a Time of Change: A Scoping Study for the Central Pine Barrens*. Long Island Natural History Conference, Long Island, New York."
+
+- category: Posters
+  items:
+    - text: "Enriquez, K., & **Wang, Y.** (2026, March). *Reimagining the Path of Water: Designing Resilient Futures*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
+    - text: "Nabil, A., & **Wang, Y.** (2026, March). *Reclaiming a Cultural Corridor in a Historic Settlement: Integrating Community-Based Solutions and Interactive Landscape Design Strategies*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
+    - text: "Frampton, C., Hebert, E., Ramirez, L., Freeman, N., Brannum, K., & **Wang, Y.** (2026, March). *Growing Green, Building Community: Participatory Design in St. James Parish*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
+    - text: "Waliuba, J., Aliyeva, N., Wang, Q., & **Wang, Y.** (2026, March). *Eco &#124; Collective: Interdisciplinary Collaboration for Community Resilience in Savannah, Georgia*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
+    - text: "Waliuba, J., Aliyeva, N., Wang, Q., & **Wang, Y.** (2025, November). *Eco &#124; Collective Designing: Inclusive Futures for Savannah Georgia*. University of Georgia River Basin Center Research Symposium, Athens, Georgia."
+    - text: "Wang, Q., & **Wang, Y.** (2025, October). *Collaborative Design Education for Community Resilience: Insights from UGA and LSU Urban and Landscape Design Studios*. Georgia Resiliency Conference, Jekyll Island, Georgia."
+    - text: "Waliuba, J., Wang, Q., & **Wang, Y.** (2025, September). *Eco &#124; Collective Designing Inclusive Futures to E.A.S.E. Savannah Georgia*. Urban Health Symposium, Healthy Cities for the Next Decade: A Call to Action, Philadelphia, Pennsylvania."
+    - text: "Freeman, N., Baos, C., & **Wang, Y.** (2025, May). *Port Fourchon: American Working Coast*. Louisiana Remote Sensing & GIS Workshop, Baton Rouge, Louisiana."
+    - text: "Freeman, N., Baos, C., & **Wang, Y.** (2025, March). *Port Fourchon: American Working Coast*. Council of Educators in Landscape Architecture (CELA), Portland, Oregon."
+    - text: "**Wang, Y.** (2023, March). *Enhancing the Science-Practice Interface: Co-Production of Knowledge for Community-Based Climate Adaptation Planning*. Council of Educators in Landscape Architecture (CELA), San Antonio, Texas."
+    - text: "**Wang, Y.** (2022, December). *Community Engagement in Climate Change Adaptation Planning*. 1st International Association China Planning (IACP) Planning Research & Career Development Symposium, Gainesville, Florida."
+    - text: "**Wang, Y.**, & Bryant, M. (2022, November). *Reframing Coastal Adaptation Planning: Louisiana's Strategic Adaptations for Future Environments*. Association for Public Policy Analysis and Management (APPAM) Annual Conference, online."
+    - text: "**Wang, Y.** (2022, July). *Advancing Coastal Adaptation Planning: Analysis of Louisiana's Strategic Adaptations for Future Environments*. 47th Annual Natural Hazards Research and Applications Workshop & Researchers Meeting, Broomfield, Colorado."
+    - text: "**Wang, Y.** (2021, July). *How to Implement Managed Retreat? Analysis of Ex Ante Managed Retreat Cases*. 46th Annual Natural Hazards Research and Applications Workshop & Researchers Meeting, Broomfield, Colorado."
+    - text: "**Wang, Y.**, & Bryant, M. (2020, October). *An Examination of Sea-Level Visualization Tools Used in Land Use Planning Communication Regarding Managed Retreat*. Association of Collegiate Schools of Planning (ACSP) Annual Conference, online."
+    - text: "**Wang, Y.** (2020, January). *Managed Retreat Visualizations for Land Use Planning in Coastal Communities*. National Center for Science Education 2020 Annual Conference, Washington, D.C."
+    - text: "**Wang, Y.** (2019, July). *Information Visualization of Superstorm Sandy Impacts on Green Infrastructure in New York City*. 44th Annual Natural Hazards Research and Applications Workshop & Researchers Meeting, Broomfield, Colorado."
