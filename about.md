@@ -23,10 +23,8 @@ AECOM and AUBE.
 
 ## Education
 
-- PhD, Environmental Science, SUNY College of Environmental Science and Forestry, 2023
-- Certificate of Advanced Study in Data Science, Syracuse University, 2023
-- MS, Urban Planning, Beijing Forestry University, 2012
-- Bachelor of Landscape Architecture, Inner Mongolia Agricultural University, 2008
+- PhD, Environmental Science, SUNY College of Environmental Science and Forestry
+- MS, Urban Planning, Beijing Forestry University
 
 ## Selected honors
 
