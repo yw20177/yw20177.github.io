@@ -4,12 +4,12 @@
 
 - name: "Israt Jahan"
   role: "Doctor of Design candidate"
-  photo: ""
+  photo: "/assets/images/people/israt-jahan.jpg"
   bio: "Israt Jahan is a Doctor of Design candidate at LSU with a background in architecture and disaster management, specializing in climate change and adaptation. Her research explores climate-induced displacement, place attachment and psychosocial well-being, and how the design of public spaces can strengthen social connection and community adaptation. In the lab she produces technical drawings and graphics that turn coastal resilience strategies into clear visuals for project communication and community engagement. She also teaches undergraduate interior design courses at LSU."
 
 - name: "Emilie Hebert"
   role: "Master of Landscape Architecture"
-  photo: ""
+  photo: "/assets/images/people/emilie-hebert.jpg"
   bio: "Emilie Hebert is a third-year Master of Landscape Architecture student at LSU, expected to graduate in May 2027. Originally from Lafayette, Louisiana, she earned a bachelor's degree in architecture in 2021 and then spent three years working in residential architecture and landscape design. After graduating, she hopes to join a landscape architecture firm focused on public spaces that balance ecological health and community well-being."
 
 - name: "Kaleb Sydnor"
@@ -19,12 +19,12 @@
 
 - name: "Cooper Ancale"
   role: "Bachelor of Landscape Architecture"
-  photo: ""
+  photo: "/assets/images/people/cooper-ancale.jpg"
   bio: "Cooper Ancale is a fourth-year student in the Bachelor of Landscape Architecture program at LSU's Robert Reich School of Landscape Architecture. Cooper sees design as a way to bring people together and build community, and as a way to tell a story, with each project carrying a story of its own. Outside the studio, Cooper enjoys sketching, watercolor painting and working in the garden."
 
 - name: "Emilia (Mia) Boggs-Fernandez"
   role: "Bachelor of Landscape Architecture"
-  photo: ""
+  photo: "/assets/images/people/mia-boggs-fernandez.jpg"
   bio: "Mia Boggs-Fernandez is a third-year Bachelor of Landscape Architecture student at LSU. She is interested in the environmental challenges facing coastal regions, including shoreline erosion, land loss and the protection of coastal ecosystems, and in how ecological restoration and nature-based solutions can address them. On the living shoreline research team, she turns shoreline strategies studied at coastal sites into physical prototypes to explore how they can improve stability, resilience and ecological function."
 
 - name: "Joseph Brooks"
