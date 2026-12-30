@@ -1,15 +1,19 @@
 # Co-Production Lab members, in display order.
 # `photo` is a path under /assets/images/people/. Leave it empty ("") to show
-# a grey placeholder. `bio` is optional; *asterisks* make italics.
+# a grey placeholder. The photo is cropped to a square around its middle; if
+# that cuts off the head, add `photo_position: "center top"` to keep the top
+# of the picture instead. `bio` is optional; *asterisks* make italics.
 
 - name: "Israt Jahan"
   role: "Doctor of Design candidate"
   photo: "/assets/images/people/israt-jahan.jpg"
+  photo_position: "center top"
   bio: "Israt Jahan is a Doctor of Design candidate at LSU with a background in architecture and disaster management, specializing in climate change and adaptation. Her research explores climate-induced displacement, place attachment and psychosocial well-being, and how the design of public spaces can strengthen social connection and community adaptation. In the lab she produces technical drawings and graphics that turn coastal resilience strategies into clear visuals for project communication and community engagement. She also teaches undergraduate interior design courses at LSU."
 
 - name: "Emilie Hebert"
   role: "Master of Landscape Architecture"
   photo: "/assets/images/people/emilie-hebert.jpg"
+  photo_position: "center top"
   bio: "Emilie Hebert is a third-year Master of Landscape Architecture student at LSU, expected to graduate in May 2027. Originally from Lafayette, Louisiana, she earned a bachelor's degree in architecture in 2021 and then spent three years working in residential architecture and landscape design. After graduating, she hopes to join a landscape architecture firm focused on public spaces that balance ecological health and community well-being."
 
 - name: "Kaleb Sydnor"

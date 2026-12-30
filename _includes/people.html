@@ -2,7 +2,7 @@
 {%- for person in site.data.lab_members %}
 <article class="person reveal">
 <div class="person__photo">
-<img src="{% if person.photo and person.photo != "" %}{{ person.photo | relative_url }}{% else %}{{ '/assets/images/photo-placeholder.svg' | relative_url }}{% endif %}" alt="{% if person.photo and person.photo != "" %}Portrait of {{ person.name | escape }}{% endif %}" loading="lazy">
+<img src="{% if person.photo and person.photo != "" %}{{ person.photo | relative_url }}{% else %}{{ '/assets/images/photo-placeholder.svg' | relative_url }}{% endif %}" alt="{% if person.photo and person.photo != "" %}Portrait of {{ person.name | escape }}{% endif %}" loading="lazy"{% if person.photo_position and person.photo_position != "" %} style="object-position: {{ person.photo_position }}"{% endif %}>
 </div>
 <div class="person__body">
 <h3 class="person__name">{{ person.name | escape }}</h3>
