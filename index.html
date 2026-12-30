@@ -57,9 +57,20 @@ layout: default
     </p>
   </div>
   {%- if site.author.photo and site.author.photo != "" %}
-  <div class="intro__photo reveal">
-    <img src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name | escape }}">
-  </div>
+  <figure class="intro__side reveal">
+    <div class="intro__photo">
+      <img src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name | escape }}">
+    </div>
+    <figcaption class="intro__who">
+      <span class="intro__name">{{ site.author.name | escape }}{% if site.author.credentials and site.author.credentials != "" %}, {{ site.author.credentials | escape }}{% endif %}</span>
+      {%- if site.author.role and site.author.role != "" %}
+      <span class="intro__role">{{ site.author.role | escape }}</span>
+      {%- endif %}
+      {%- if site.author.affiliation and site.author.affiliation != "" %}
+      <span class="intro__affil">{% if site.author.affiliation_url and site.author.affiliation_url != "" %}<a href="{{ site.author.affiliation_url }}">{{ site.author.affiliation | escape }}</a>{% else %}{{ site.author.affiliation | escape }}{% endif %}</span>
+      {%- endif %}
+    </figcaption>
+  </figure>
   {%- endif %}
 </section>
 
