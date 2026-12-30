@@ -2,8 +2,12 @@
 # Each item needs `text` (the full citation; *asterisks* make italics,
 # **double asterisks** make bold). `doi` and `url` are optional.
 # Write a vertical bar as &#124; so it is not mistaken for a table.
+# `limit` (optional) shows only the first so many items of a category;
+# the rest stay in this file but do not appear on the site.
 
 - category: Journal Articles
+  heading: Selected Journal Articles
+  limit: 5
   items:
     - text: "Islam, M. M., **Wang, Y.**, Jahan, I., Sahoo, B., Jamal, A., Summerlin, S., Lehmann, B., & Birch, T. (2026). Nature-Inspired Hexagonal Terraces for Coastal Wetland Restoration: A Numerical Assessment of Sediment Retention and Hydrodynamic Performance in Coastal Louisiana. *Estuarine, Coastal and Shelf Science*."
     - text: "**Wang, Y.**, & Wang, Q. (2026). Designing with Communities: Co-Production as a Pedagogical Framework for Climate-Responsive Design Studios in Louisiana. *Landscape Research Record*."
@@ -38,6 +42,8 @@
     - text: "**Wang, Y.** (2025, November). National Urban Research & Extension Center, Built Environment Rx: Healing Urban Systems through Design, Policy, and Practice. Washington State University, online."
 
 - category: Conference Presentations
+  heading: Selected Conference Presentations
+  limit: 5
   items:
     - text: "Wang, Q., & **Wang, Y.** (2026, October). *Designing Flood-Resilient Housing on Reclaimed Land*. 2026 Intersections Research Conference: Urban Design Matters, New York, New York."
     - text: "**Wang, Y.**, & Wang, Q. (2026, October). *Community-Driven Coastal Resilience: Interdisciplinary Urban and Landscape Design Studios in Louisiana*. Association of Collegiate Schools of Planning (ACSP) Annual Conference."
@@ -62,6 +68,8 @@
     - text: "**Wang, Y.**, & Bryant, M. (2019, March). *Public Engagement in a Time of Change: A Scoping Study for the Central Pine Barrens*. Long Island Natural History Conference, Long Island, New York."
 
 - category: Posters
+  heading: Selected Posters
+  limit: 5
   items:
     - text: "Enriquez, K., & **Wang, Y.** (2026, March). *Reimagining the Path of Water: Designing Resilient Futures*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."
     - text: "Nabil, A., & **Wang, Y.** (2026, March). *Reclaiming a Cultural Corridor in a Historic Settlement: Integrating Community-Based Solutions and Interactive Landscape Design Strategies*. Council of Educators in Landscape Architecture (CELA), Cincinnati, Ohio."

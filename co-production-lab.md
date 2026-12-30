@@ -2,9 +2,9 @@
 layout: page
 title: Co-Production Lab
 permalink: /co-production-lab/
+eyebrow: Louisiana State University
+lead: "The Co-Production Lab studies and practices how communities, scientists and designers plan for climate resilience together."
 ---
-
-<p class="lead">The Co-Production Lab studies and practices how communities, scientists and designers plan for climate resilience together.</p>
 
 ## What we do
 

@@ -1,7 +1,15 @@
 ---
 layout: default
 ---
-<article class="prose">
-  <h1>{{ page.title | escape }}</h1>
+<header class="wrap page-hero" id="top">
+  {%- if page.eyebrow %}
+  <p class="label">{{ page.eyebrow | escape }}</p>
+  {%- endif %}
+  <h1 class="display"><span>{{ page.title | escape }}</span></h1>
+  {%- if page.lead %}
+  <p class="lead">{{ page.lead }}</p>
+  {%- endif %}
+</header>
+<article class="wrap prose page-body">
   {{ content }}
 </article>

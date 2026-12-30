@@ -4,7 +4,8 @@
 # ---------------------------------------------------------------
 
 title: "Yao Wang"                       # shown in the top-left corner and browser tab
-tagline: "I work with coastal communities, scientists and designers to plan for climate change together, a process known as co-production."
+tagline: "I work with coastal communities, scientists and designers to plan for climate change <em>together</em>, a process known as <em>co-production</em>."   # large text on the home page; <em>…</em> highlights a phrase
+hero_label: "Co-Production Lab · Louisiana State University"   # small line above the large text (leave empty to hide)
 description: "Yao Wang is an Assistant Professor in the Robert Reich School of Landscape Architecture at Louisiana State University, working on co-production and coastal climate resilience."
 
 url: "https://yw20177.github.io"
@@ -15,7 +16,7 @@ author:
   credentials: "Ph.D."                  # shown after the name on the About page
   role: "Assistant Professor"
   affiliation: "Robert Reich School of Landscape Architecture, Louisiana State University"
-  affiliation_url: "https://design.lsu.edu/"
+  affiliation_url: "https://design.lsu.edu/faculty/wang-yao/"
   email: "yaowang@lsu.edu"              # leave empty to hide
   photo: "/assets/images/people/yao-wang.jpg"
   cv: ""                                # e.g. /assets/files/cv.pdf (leave empty to hide)

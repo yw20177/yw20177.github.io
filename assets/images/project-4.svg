@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Placeholder image">
-  <rect width="800" height="600" fill="#dfe9dc"/>
-  <path d="M400 110 L520 180 V320 L400 390 L280 320 V180Z" fill="#3f6b3a" opacity=".2"/>
-  <path d="M560 250 L660 308 V424 L560 482 L460 424 V308Z" fill="#3f6b3a" opacity=".26"/>
-  <path d="M240 250 L340 308 V424 L240 482 L140 424 V308Z" fill="#3f6b3a" opacity=".16"/>
-  <rect y="500" width="800" height="100" fill="#3f6b3a" opacity=".3"/>
-</svg>

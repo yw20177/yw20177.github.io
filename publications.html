@@ -2,11 +2,38 @@
 layout: page
 title: Publications
 permalink: /publications/
+eyebrow: Research
 ---
+{%- comment -%} A category with `limit` shows only its first so many items. {%- endcomment -%}
+{%- assign total = 0 -%}
+{%- for section in site.data.publications -%}
+  {%- assign count = section.items.size -%}
+  {%- if section.limit and section.limit < count -%}{%- assign count = section.limit -%}{%- endif -%}
+  {%- assign total = total | plus: count -%}
+{%- endfor %}
+<div class="pub-tools wide">
+  <label class="pub-search">
+    <span class="visually-hidden">Search publications</span>
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="search" id="pub-search" placeholder="Search by title, author or venue" autocomplete="off">
+  </label>
+  <div class="chips" role="group" aria-label="Filter by type">
+    <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All <span>{{ total }}</span></button>
+    {%- for section in site.data.publications %}
+    {%- assign count = section.items.size -%}
+    {%- if section.limit and section.limit < count -%}{%- assign count = section.limit -%}{%- endif %}
+    <button class="chip" type="button" data-filter="{{ section.category | slugify }}" aria-pressed="false">{{ section.category | escape }} <span>{{ count }}</span></button>
+    {%- endfor %}
+  </div>
+  <p class="pub-status" aria-live="polite"></p>
+</div>
 {%- for section in site.data.publications %}
-<h2>{{ section.category | escape }}</h2>
-<ul class="pub-list">
-  {%- for pub in section.items %}
+{%- assign shown = section.items -%}
+{%- if section.limit and section.limit < section.items.size -%}{%- assign shown = section.items | slice: 0, section.limit -%}{%- endif %}
+<section class="pub-group wide" data-category="{{ section.category | slugify }}">
+<h2>{{ section.heading | default: section.category | escape }} <span class="pub-group__count">{{ shown.size }}</span></h2>
+<ol class="pub-list">
+  {%- for pub in shown %}
   <li>
     {{ pub.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
     {%- if pub.doi and pub.doi != "" %}
@@ -17,5 +44,7 @@ permalink: /publications/
     {%- endif %}
   </li>
   {%- endfor %}
-</ul>
+</ol>
+</section>
 {%- endfor %}
+<p class="pub-empty wide" hidden>Nothing matches that search.</p>

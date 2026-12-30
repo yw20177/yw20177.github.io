@@ -1,0 +1,25 @@
+# Research areas shown on the home page, in display order.
+# `projects` lists the file names (without .md) of related pages in _projects.
+
+- title: "Co-production with communities"
+  text: "Working with tribes, parishes and local organizations so that the people who live with coastal change help shape the plans made for it."
+  projects:
+    - pointe-au-chien-living-shorelines
+    - st-james-parish-resilience
+
+- title: "Nature-based coastal design"
+  text: "Living shorelines and other nature-based designs that protect communities, working coasts and cultural heritage."
+  projects:
+    - pointe-au-chien-living-shorelines
+    - port-fourchon
+
+- title: "Flood risk and decision tools"
+  text: "Interactive platforms that let local decision-makers test floodplain and mitigation scenarios with integrated data."
+  projects:
+    - flood-mitigation-sandbox
+
+- title: "Design studios and AI"
+  text: "Service-learning studios and AI-assisted tools that connect students, environmental data and community knowledge."
+  projects:
+    - lsu-uga-design-studios
+    - embodied-ai-studio

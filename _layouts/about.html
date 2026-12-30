@@ -1,15 +1,19 @@
 ---
 layout: default
 ---
-<article class="about">
+<article class="wrap about" id="top">
   <aside class="about__side">
     {%- if site.author.photo and site.author.photo != "" %}
-    <img class="about__photo" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name | escape }}">
+    <div class="portrait reveal"><img src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name | escape }}"></div>
+    {%- endif %}
+    {%- if site.author.email and site.author.email != "" %}
+    <p class="about__email"><a href="mailto:{{ site.author.email }}">{{ site.author.email | escape }}</a></p>
     {%- endif %}
     {% include social-links.html %}
   </aside>
   <div class="about__main prose">
-    <h1>{{ site.author.name | escape }}{% if site.author.credentials and site.author.credentials != "" %}, {{ site.author.credentials | escape }}{% endif %}</h1>
+    <p class="label">About</p>
+    <h1 class="display"><span>{{ site.author.name | escape }}</span>{% if site.author.credentials and site.author.credentials != "" %}, {{ site.author.credentials | escape }}{% endif %}</h1>
     <p class="role">
       {{ site.author.role | escape }}<br>
       {%- if site.author.affiliation_url and site.author.affiliation_url != "" %}

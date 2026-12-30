@@ -2,27 +2,31 @@
 layout: page
 title: Courses
 permalink: /courses/
+eyebrow: Teaching
 ---
 {%- for group in site.data.courses %}
+<section class="course-group wide">
 <h2>{{ group.group | escape }}</h2>
 <ul class="course-list">
   {%- for course in group.items %}
   <li class="course">
-    <p class="course__meta">{{ course.code | escape }}{% if course.level %} · {{ course.level | escape }}{% endif %}</p>
-    <h3 class="course__title">
-      {%- if course.url and course.url != "" -%}
-      <a href="{{ course.url }}">{{ course.title | escape }}</a>
-      {%- else -%}
-      {{ course.title | escape }}
-      {%- endif -%}
-    </h3>
-    {%- if course.terms %}
-    <p class="course__terms">{{ course.terms | escape }}</p>
-    {%- endif %}
-    {%- if course.description %}
-    <p>{{ course.description }}</p>
-    {%- endif %}
+    <span class="course__code">{{ course.code | escape }}</span>
+    <span class="course__main">
+      <span class="course__title">
+        {%- if course.url and course.url != "" -%}
+        <a href="{{ course.url }}">{{ course.title | escape }}</a>
+        {%- else -%}
+        {{ course.title | escape }}
+        {%- endif -%}
+      </span>
+      {%- if course.description %}
+      <span class="course__desc">{{ course.description }}</span>
+      {%- endif %}
+    </span>
+    <span class="course__level">{{ course.level | escape }}</span>
+    <span class="course__terms">{{ course.terms | escape }}</span>
   </li>
   {%- endfor %}
 </ul>
+</section>
 {%- endfor %}

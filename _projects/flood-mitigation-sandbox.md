@@ -1,9 +1,12 @@
 ---
 title: "Flood Risk Mitigation Sandbox"
 summary: "An interactive platform that lets Louisiana parishes test floodplain ordinance and mitigation scenarios together."
-image: /assets/images/project-2.svg
+image: /assets/images/projects/cover-sandbox.svg
 image_alt: ""
 order: 2
+role: "Co-Principal Investigator"
+period: "2024–2026"
+funding: "National Science Foundation, ReDDDoT Phase 2"
 ---
 
 The Climate-Informed Flood Risk Mitigation Sandbox is an interactive software
@@ -17,12 +20,6 @@ hazards, economic impacts, building vulnerability and population exposure.
 
 I lead the co-production and stakeholder engagement work, collaborating with
 parish partners to align community priorities with scientific analysis.
-
-## Details
-
-- **Role:** Co-Principal Investigator
-- **Period:** 2024–2026
-- **Funding:** National Science Foundation, ReDDDoT Phase 2
 
 ## Related
 

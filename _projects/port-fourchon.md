@@ -1,9 +1,11 @@
 ---
 title: "Port Fourchon: A Working Coast"
 summary: "Nature-based design and cultural heritage for a climate-resilient working coast."
-image: /assets/images/project-4.svg
+image: /assets/images/projects/cover-port.svg
 image_alt: ""
 order: 4
+role: "Advisor (summer program); Principal Investigator (pilot study)"
+period: "2024–present"
 ---
 
 Since 2024 I have advised interdisciplinary student teams working on Port
@@ -16,11 +18,6 @@ other universities.
 In 2026 an LSU College of Art + Design micro-grant began supporting a pilot
 study, *AI-Enabled Co-Production as Social Infrastructure for Living Shoreline
 Decision-Making*.
-
-## Details
-
-- **Role:** Advisor (summer program); Principal Investigator (pilot study)
-- **Period:** 2024–present
 
 ## Related
 

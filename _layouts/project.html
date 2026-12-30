@@ -1,14 +1,66 @@
 ---
 layout: default
 ---
-<article class="prose">
-  <p class="eyebrow"><a href="{{ '/' | relative_url }}">Projects</a></p>
-  <h1>{{ page.title | escape }}</h1>
-  {%- if page.summary %}
-  <p class="lead">{{ page.summary }}</p>
-  {%- endif %}
+{%- assign projects = site.projects | sort: "order" -%}
+{%- assign idx = 0 -%}
+{%- for p in projects -%}
+  {%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign last = projects.size | minus: 1 -%}
+{%- assign prev_idx = idx | minus: 1 -%}
+{%- if prev_idx < 0 -%}{%- assign prev_idx = last -%}{%- endif -%}
+{%- assign next_idx = idx | plus: 1 -%}
+{%- if next_idx > last -%}{%- assign next_idx = 0 -%}{%- endif -%}
+{%- assign prev_project = projects[prev_idx] -%}
+{%- assign next_project = projects[next_idx] -%}
+<article class="project" id="top">
+  <header class="wrap project__head">
+    <p class="label label--link"><a href="{{ '/' | relative_url }}#projects">&larr; All projects</a></p>
+    <h1 class="display">{{ page.title | escape }}</h1>
+    {%- if page.summary %}
+    <p class="lead">{{ page.summary }}</p>
+    {%- endif %}
+  </header>
   {%- if page.image %}
-  <img class="hero-image" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}">
+  <div class="wrap wrap--wide">
+    <div class="project__media">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" style="view-transition-name: cover-{{ page.slug }}">
+    </div>
+  </div>
   {%- endif %}
-  {{ content }}
+  <div class="wrap project__grid">
+    {%- if page.role or page.period or page.funding or page.partners %}
+    <aside class="project__facts reveal">
+      <dl>
+        {%- if page.role %}
+        <dt>Role</dt><dd>{{ page.role | escape }}</dd>
+        {%- endif %}
+        {%- if page.period %}
+        <dt>Period</dt><dd>{{ page.period | escape }}</dd>
+        {%- endif %}
+        {%- if page.funding %}
+        <dt>Funding</dt><dd>{{ page.funding | escape }}</dd>
+        {%- endif %}
+        {%- if page.partners %}
+        <dt>Partners</dt><dd>{{ page.partners | escape }}</dd>
+        {%- endif %}
+      </dl>
+    </aside>
+    {%- endif %}
+    <div class="prose project__body">
+      {{ content }}
+    </div>
+  </div>
 </article>
+{%- if projects.size > 1 %}
+<nav class="wrap pager" aria-label="More projects">
+  <a class="pager__link" href="{{ prev_project.url | relative_url }}">
+    <span class="pager__thumb"><img src="{{ prev_project.image | relative_url }}" alt="" loading="lazy"></span>
+    <span class="pager__text"><span class="eyebrow">&larr; Previous</span><span class="pager__title">{{ prev_project.title | escape }}</span></span>
+  </a>
+  <a class="pager__link pager__link--next" href="{{ next_project.url | relative_url }}">
+    <span class="pager__text"><span class="eyebrow">Next &rarr;</span><span class="pager__title">{{ next_project.title | escape }}</span></span>
+    <span class="pager__thumb"><img src="{{ next_project.image | relative_url }}" alt="" loading="lazy"></span>
+  </a>
+</nav>
+{%- endif %}

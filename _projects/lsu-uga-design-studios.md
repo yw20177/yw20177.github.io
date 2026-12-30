@@ -1,9 +1,12 @@
 ---
 title: "LSU–UGA Interdisciplinary Design Studios"
 summary: "Cross-institutional design and planning studios that work with communities on coastal resilience."
-image: /assets/images/project-5.svg
+image: /assets/images/projects/cover-studios.svg
 image_alt: ""
 order: 5
+role: "Principal Investigator"
+period: "2024–2026"
+funding: "Louisiana Sea Grant, Environmental Literacy & Workforce Development Fund"
 ---
 
 These studios connect landscape architecture students at LSU with planning and
@@ -16,12 +19,6 @@ builds co-production research into design and planning studios at both
 universities. Working with Dana Brown & Associates, the studios use place-based
 learning, community outreach and participatory science to co-produce solutions
 for wetland restoration and water retention.
-
-## Details
-
-- **Role:** Principal Investigator
-- **Period:** 2024–2026
-- **Funding:** Louisiana Sea Grant, Environmental Literacy & Workforce Development Fund
 
 ## Student awards
 

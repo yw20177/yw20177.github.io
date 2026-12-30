@@ -1,12 +1,14 @@
-<div class="people">
+<div class="people wide">
 {%- for person in site.data.lab_members %}
-<article class="person">
-<img class="person__photo" src="{% if person.photo and person.photo != "" %}{{ person.photo | relative_url }}{% else %}{{ '/assets/images/photo-placeholder.svg' | relative_url }}{% endif %}" alt="{% if person.photo and person.photo != "" %}Portrait of {{ person.name | escape }}{% endif %}" loading="lazy">
+<article class="person reveal">
+<div class="person__photo">
+<img src="{% if person.photo and person.photo != "" %}{{ person.photo | relative_url }}{% else %}{{ '/assets/images/photo-placeholder.svg' | relative_url }}{% endif %}" alt="{% if person.photo and person.photo != "" %}Portrait of {{ person.name | escape }}{% endif %}" loading="lazy">
+</div>
 <div class="person__body">
 <h3 class="person__name">{{ person.name | escape }}</h3>
 <p class="person__role">{{ person.role | escape }}</p>
 {%- if person.bio and person.bio != "" %}
-{{ person.bio | markdownify }}
+<div class="person__bio">{{ person.bio | markdownify }}</div>
 {%- endif %}
 </div>
 </article>

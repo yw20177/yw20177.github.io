@@ -1,6 +1,18 @@
 <footer class="site-footer">
-  <div class="wrap site-footer__inner">
-    <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name | escape }}</p>
-    {% include social-links.html %}
+  <div class="wrap">
+    {%- if site.author.email and site.author.email != "" %}
+    <div class="site-footer__contact reveal">
+      <p class="label">Get in touch</p>
+      <a class="site-footer__email" href="mailto:{{ site.author.email }}">
+        <span>{{ site.author.email | escape }}</span>
+        <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+    {%- endif %}
+    <div class="site-footer__base">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name | escape }} · {% if site.author.affiliation_url and site.author.affiliation_url != "" %}<a href="{{ site.author.affiliation_url }}">{{ site.author.affiliation | escape }}</a>{% else %}{{ site.author.affiliation | escape }}{% endif %}</p>
+      {% include social-links.html %}
+      <a class="site-footer__top" href="#top">Back to top &uarr;</a>
+    </div>
   </div>
 </footer>
