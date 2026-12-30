@@ -1,0 +1,12 @@
+{%- comment -%} News items from _data/news.yml, one line each. {%- endcomment -%}
+<ul class="news-list">
+  {%- for item in site.data.news %}
+  <li class="news-item">
+    <span class="news-item__date">{{ item.date | escape }}</span>
+    <span class="news-item__main">
+      <a class="news-item__title" href="{{ item.url }}">{{ item.title | escape }}</a>
+      <span class="news-item__source">{{ item.source | escape }}{% if item.note and item.note != "" %}. {{ item.note | escape }}{% endif %}</span>
+    </span>
+  </li>
+  {%- endfor %}
+</ul>

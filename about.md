@@ -34,3 +34,7 @@ AECOM and AUBE.
 - Suzanne L. Turner Professorship in Landscape Architecture, LSU, 2025
 - Excellence in Teaching Award, SUNY-ESF, 2022
 - Outstanding Ph.D. Scholar in Environmental Science, SUNY-ESF, 2021
+
+## In the news
+
+{% include news.html %}

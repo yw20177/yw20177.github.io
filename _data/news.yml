@@ -1,0 +1,46 @@
+# News shown on the About page under "In the news", newest first.
+# Each item: date (as it should appear), title, source, url, and an optional note.
+# Only news published by the college or the university goes here.
+
+- date: "Oct 2026"
+  title: "Landscape Architecture Research Team Investigates Louisiana Park"
+  source: "LSU College of Art & Design"
+  url: "https://design.lsu.edu/landscape-architecture-research-team-investigates-louisiana-park/"
+  note: "Case study of Gretna City Park for the Landscape Architecture Foundation."
+
+- date: "Apr 2026"
+  title: "Yao Wang, Lillian Bridwell-Bowles Innovative C-I Teacher Award recipient"
+  source: "LSU Communication across the Curriculum"
+  url: "https://www.lsu.edu/cxc/news/2026/yaowang.php"
+
+- date: "Mar 2026"
+  title: "Yao Wang Awarded 2026 Lillian Bridwell-Bowles Innovative C-I Teacher Award"
+  source: "LSU College of Art & Design"
+  url: "https://design.lsu.edu/yao-wang-awarded-2026-lillian-bridwell-bowles-innovative-c-i-teacher-award/"
+
+- date: "Aug 2025"
+  title: "LSU Students Won 2025 ASLA Georgia Student Honor Award"
+  source: "LSU College of Art & Design"
+  url: "https://design.lsu.edu/lsu-students-won-2025-asla-georgia-student-honor-award/"
+  note: "A studio project taught with the University of Georgia."
+
+- date: "Jun 2025"
+  title: "LSU Faculty and Student Researchers Develop Engineering and Design Solutions Aimed to Advance Coastal Resilience"
+  source: "LSU College of Art & Design"
+  url: "https://design.lsu.edu/lsu-faculty-and-student-researchers-develop-engineering-and-design-solutions-aimed-to-advance-coastal-resilience/"
+  note: "Panel at State of the Coast 2025."
+
+- date: "Feb 2025"
+  title: "Research Aims to Combat Flooding in Louisiana"
+  source: "LSU College of Art & Design"
+  url: "https://design.lsu.edu/research-aims-to-combat-flooding-in-louisiana/"
+
+- date: "Dec 2024"
+  title: "Interdisciplinary Collaboration on a Service-Learning Project in Savannah: LSU and UGA Students Forge Connections Through Design"
+  source: "LSU College of Art & Design"
+  url: "https://design.lsu.edu/interdisciplinary-collaboration-on-a-service-learning-project-in-savannah-lsu-and-uga-students-forge-connections-through-design/"
+
+- date: "Oct 2024"
+  title: "Yao Wang Awarded NSF Grant For Flood Risk Mitigation Research"
+  source: "LSU College of Art & Design"
+  url: "https://design.lsu.edu/yao-wang-awarded-nsf-grant-for-flood-risk-mitigation-research/"
