@@ -1,0 +1,22 @@
+{%- comment -%} The project cards, three to a row. Used on the lab page. {%- endcomment -%}
+{%- assign card_projects = site.projects | sort: "order" %}
+<div class="cards wide">
+  {%- for project in card_projects %}
+  {%- assign num = forloop.index | prepend: '0' | slice: -2, 2 %}
+  <a class="card reveal" href="{{ project.url | relative_url }}">
+    <span class="card__media">
+      {%- if project.image %}
+      <img src="{{ project.image | relative_url }}" alt="" loading="lazy" style="view-transition-name: cover-{{ project.slug }}">
+      {%- endif %}
+      <span class="card__arrow" aria-hidden="true">&rarr;</span>
+    </span>
+    <span class="card__body">
+      <span class="card__num">{{ num }}</span>
+      <span class="card__title"><span>{{ project.title | escape }}</span></span>
+      {%- if project.summary %}
+      <span class="card__summary">{{ project.summary }}</span>
+      {%- endif %}
+    </span>
+  </a>
+  {%- endfor %}
+</div>

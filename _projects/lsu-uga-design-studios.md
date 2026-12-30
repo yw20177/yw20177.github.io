@@ -20,14 +20,10 @@ universities. Working with Dana Brown & Associates, the studios use place-based
 learning, community outreach and participatory science to co-produce solutions
 for wetland restoration and water retention.
 
-## Student awards
+## Student work
 
-- *Flow, Form, and Co-Design*: ASLA Louisiana Student Honor Award, 2026.
-- *Flow, Form, and Co-Production*: ASLA Georgia Student Honor Award, 2026.
-- *Eco&#124;Collective: Design Inclusive Future for Savannah, Georgia*: ASLA Georgia
-  Student Honor Award, 2025
-  ([LSU news](https://design.lsu.edu/lsu-students-won-2025-asla-georgia-student-honor-award/)),
-  and ASLA Louisiana Student Merit Award, 2026.
+Student projects from the studios, and the awards they have received, are on
+the [Courses]({{ '/courses/' | relative_url }}) page.
 
 ## Related
 

@@ -3,28 +3,73 @@ layout: page
 title: Courses
 permalink: /courses/
 eyebrow: Teaching
+lead: "Taught at the Robert Reich School of Landscape Architecture, Louisiana State University, unless noted."
+show_reserved: true     # true shows empty frames where student work will go; false hides them
 ---
 {%- for group in site.data.courses %}
 <section class="course-group wide">
 <h2>{{ group.group | escape }}</h2>
 <ul class="course-list">
   {%- for course in group.items %}
-  <li class="course">
-    <span class="course__code">{{ course.code | escape }}</span>
-    <span class="course__main">
-      <span class="course__title">
-        {%- if course.url and course.url != "" -%}
-        <a href="{{ course.url }}">{{ course.title | escape }}</a>
-        {%- else -%}
-        {{ course.title | escape }}
-        {%- endif -%}
+  {%- assign have = course.work.size | default: 0 %}
+  {%- assign spare = 3 | minus: have %}
+  <li class="course-item" id="{{ course.code | slugify }}">
+    <div class="course">
+      <span class="course__code">{{ course.code | escape | replace: " / ", "<br>" }}</span>
+      <span class="course__main">
+        <span class="course__title">
+          {%- if course.url and course.url != "" -%}
+          <a href="{{ course.url }}">{{ course.title | escape }}</a>
+          {%- else -%}
+          {{ course.title | escape }}
+          {%- endif -%}
+        </span>
+        {%- if course.description %}
+        <span class="course__desc">{{ course.description }}</span>
+        {%- endif %}
       </span>
-      {%- if course.description %}
-      <span class="course__desc">{{ course.description }}</span>
+      <span class="course__level">{{ course.level | escape | replace: " / ", "<br>" }}</span>
+      <span class="course__terms">{{ course.terms | escape }}</span>
+    </div>
+    {%- if have > 0 or page.show_reserved %}
+    <div class="works">
+      {%- for work in course.work %}
+      <article class="work reveal">
+        <div class="work__frame{% unless work.image and work.image != "" %} work__frame--empty{% endunless %}">
+          {%- if work.image and work.image != "" %}
+          <img src="{{ work.image | relative_url }}" alt="{{ work.title | escape }}" loading="lazy">
+          {%- else %}
+          <span class="work__empty">Image to be added</span>
+          {%- endif %}
+        </div>
+        <h3 class="work__title">
+          {%- if work.link and work.link != "" -%}
+          <a href="{{ work.link | relative_url }}">{{ work.title | escape }}</a>
+          {%- else -%}
+          {{ work.title | escape }}
+          {%- endif -%}
+        </h3>
+        {%- if work.year or work.students %}
+        <p class="work__meta">{{ work.year | escape }}{% if work.year and work.year != "" and work.students and work.students != "" %} · {% endif %}{{ work.students | escape }}</p>
+        {%- endif %}
+        {%- if work.awards and work.awards.size > 0 %}
+        <ul class="work__awards" aria-label="Awards">
+          {%- for award in work.awards %}
+          <li>{{ award.name | escape }}{% if award.year and award.year != "" %}, {{ award.year | escape }}{% endif %}</li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </article>
+      {%- endfor %}
+      {%- if page.show_reserved and spare > 0 %}
+      {%- for n in (1..spare) %}
+      <div class="work work--reserved" aria-hidden="true">
+        <div class="work__frame work__frame--empty"><span class="work__empty">Student work</span></div>
+      </div>
+      {%- endfor %}
       {%- endif %}
-    </span>
-    <span class="course__level">{{ course.level | escape }}</span>
-    <span class="course__terms">{{ course.terms | escape }}</span>
+    </div>
+    {%- endif %}
   </li>
   {%- endfor %}
 </ul>

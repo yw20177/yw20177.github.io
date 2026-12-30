@@ -1,8 +1,6 @@
 # Top navigation, in display order.
 - title: About
   url: /about/
-- title: Projects
-  url: /
 - title: Co-Production Lab
   url: /co-production-lab/
 - title: Courses
